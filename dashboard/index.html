@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบลงคะแนนไม่ไว้วางใจรัฐบาล</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/dash.css">
+</head>
+<body >
+    <header>
+        <img src="/image/logo-2.png" alt="ประชาไทย">
+        <a href="#" class="button" id="logout">ออกจากระบบ</a>
+    </header>
+
+    <main class="Thasadith"> 
+        <section class="user-profile">
+            <div class="profile-header">
+                <h2>ข้อมูลผู้ลงคะแนน</h2>
+            </div>
+
+            <div class="profile-info">
+                <div class="profile-item">
+                    <span>ชื่อผู้ลงมติ</span>
+                    <strong id="profileName">กำลังโหลด...</strong>
+                </div>
+
+                <div class="profile-item">
+                    <span>ตำแหน่ง</span>
+                    <strong id="profilePosition">กำลังโหลด...</strong>
+                </div>
+            </div>
+        </section>
+
+        
+        <aside class="voting-system">
+            <h2>ระบบลงคะแนน</h2>
+
+            <p>
+                ผู้ใดเห็นควรว่าไม่ไว้วางใจ โปรดกดปุ่มเห็นด้วย
+                <span class="green-circle">🟢</span><br>
+
+                ผู้ใดเห็นควรว่าไว้วางใจ โปรดกดปุ่มไม่เห็นด้วย
+                <span class="red-circle">🔴</span><br>
+
+                ผู้ใดเห็นควรงดออกเสียง โปรดกดปุ่มงดออกเสียง
+                <span class="yellow-circle">🟡</span>
+            </p>
+
+            <hr>
+
+            <form id="voteForm">
+
+                <div class="bulk-vote">
+                    <button type="button" data-vote="agree">
+                        ไม่ไว้วางใจคณะรัฐมนตรีทั้งคณะ
+                    </button>
+
+                    <button type="button" data-vote="disagree">
+                        ไว้วางใจคณะรัฐมนตรีทั้งคณะ
+                    </button>
+
+                    <button type="button" data-vote="none">
+                        งดออกเสียง สำหรับคณะรัฐมนตรีทั้งคณะ
+                    </button>
+                </div>
+
+                <!-- JavaScript สร้างรายการญัตติที่นี่ -->
+                <div id="motionList"></div>
+
+                <button type="submit" id="submitVote">
+                    ลงคะแนน
+                </button>
+
+                <span id="voteMessage" role="alert"></span>
+            </form>
+        </aside>
+
+    </main>
+    <script src="/javascript/vote.js"></script>
+    <script src="/javascript/fordash.js"></script>
+</body>
+</html>

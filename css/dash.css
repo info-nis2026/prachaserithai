@@ -1,0 +1,237 @@
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+}
+
+main {
+    display: flex;
+    position: relative;
+    top: 70px;
+}
+
+section {
+    width: 30%;
+    position: fixed;
+    padding: 10px;
+}
+
+.profile-header {
+    color: var(--red-col);
+    font-weight: bold;
+    padding-bottom: 5px;
+    border-bottom: 2px solid;
+    margin-bottom: 5px;
+}
+
+aside {
+    margin-left: 30%;
+    width: 70%;
+}
+
+.voting-system > h2 {
+    font-size: 2em;
+    font-family: "Anuphan";
+}
+
+.voting-system > p {
+    margin-bottom: 10px;
+}
+
+.motion-item img {
+    width: 200px;
+}
+
+.bulk-vote {
+    display: flex;
+    gap: 2px;
+    margin-bottom: 10px;
+}
+
+button {
+    font-family: "Krub";
+}
+
+button[data-vote="agree"] {
+    background: #63e99b;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+    width: 33%;
+}
+
+button[data-vote="disagree"] {
+    background: #f24c63;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+    width: 33%;
+}
+
+button[data-vote="none"] {
+    background: #f6cc53;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+    width: 33%;
+}
+
+.box-label {
+    margin: 6px 0;
+}
+
+.motion-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.motion-item .vote-options {
+    background: #eee;
+    width: 100%;
+    display: flex;
+}
+
+.motion-item label.vote-option {
+    width: 33%;
+}
+
+.motion-item {
+    margin: 10px 0;
+}
+
+.motion-item input:last-child {
+    width: 100%;
+    padding: 2px;
+    outline: none;
+    border: 1px solid #ddd;
+    background: #fff;
+    font-family: inherit;
+}
+
+button[type="submit"] {
+  /* Reset browser defaults */
+  width: 100%;
+  appearance: none;
+  border: none;
+  
+  /* Colors and typography */
+  background-color: #2563eb;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  
+  /* Sizing and layout */
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  
+  /* Smooth hover animation */
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  margin-bottom: 4em;
+}
+
+/* Hover state */
+button[type="submit"]:hover {
+  background-color: #1d4ed8;
+}
+
+/* Click / Active state */
+button[type="submit"]:active {
+  transform: scale(0.98);
+}
+
+/* Keyboard navigation focus ring */
+button[type="submit"]:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+/* Disabled state */
+button[type="submit"]:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+
+/* ==============================
+   VOTE SUCCESS BANNER
+============================== */
+
+.vote-banner-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(4px);
+}
+
+.vote-banner {
+    width: 100%;
+    max-width: 420px;
+    padding: 30px 25px;
+    background: #fff;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+    animation: voteBannerShow 0.3s ease;
+}
+
+.vote-banner-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e7f8ed;
+    color: #16a34a;
+    font-size: 35px;
+}
+
+.vote-banner h3 {
+    margin: 0 0 10px;
+    color: #166534;
+    font-size: 21px;
+}
+
+.vote-banner p {
+    margin: 0;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.vote-banner button {
+    margin-top: 22px;
+    padding: 11px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #16a34a;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.vote-banner button:hover {
+    background: #15803d;
+}
+
+@keyframes voteBannerShow {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}

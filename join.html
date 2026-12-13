@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ไว้ใจประชาชนไทย</title>
+    <link rel="stylesheet" href="/css/join.css">
+    <link rel="stylesheet" href="/css/fonts.css">
+</head>
+
+<body class="Anuphan">
+    <main>
+        <form id="loginForm">
+            <div class="card">
+                <div class="flex-col">
+                    <div class="logo">
+                        <img src="/image/logo.png" alt="ประชาไทย" height="56">
+                    </div>
+                    <h1>เข้าสู่ระบบ</h1>
+                    <p class="Thasadith">
+                        เพื่อใช้งาน ระบบลงคะแนนไม่ไว้วางใจรัฐบาล
+                    </p>
+                </div>
+
+                <div class="form-item">
+                    <label for="name">ชื่อ-สกุล</label>
+                    <select name="fullname" id="name" required>
+                        <option value="">-- ชื่อผู้ลงคะแนนเสียง --</option>
+                    </select>
+
+                    <label for="user_id">
+                        ID DISCORD <small>(ex. freethai_67)</small>
+                    </label>
+
+                    <input
+                        type="text"
+                        name="user_id"
+                        id="user_id"
+                        placeholder="กรอก Discord ID"
+                        autocomplete="off"
+                        required
+                    >
+
+                    <span id="loginMessage" role="alert"></span>
+
+                    <button type="submit" id="nextButton" disabled>
+                        ถัดไป
+                    </button>
+                </div>
+            </div>
+        </form>
+    </main>
+
+    <footer>ประชาไทย · ไม่ไว้วางใจรัฐบาล</footer>
+
+    <script src="/javascript/join.js"></script>
+</body>
+</html>

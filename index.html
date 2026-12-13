@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ไว้ใจประชาชนไทย</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <img src="/image/logo-2.png" alt="ประชาไทย">
+        <a href="/join.html" class="button">เข้าร่วมแคมเปญ</a>
+    </header>
+    
+    <main>
+        <h2 class="Anuphan">
+            แสดงความคิดเห็นและร่วมแคมเปญ <br>
+            ลงมติไม่ไว้วางใจรัฐมนตรีรายบุคคล
+        </h2>
+
+        <p>
+            รัฐมนตรี 8 คน ในคณะรัฐมนตรี นายณเดช ราชรักษ์
+            ลงมติรายบุคคล แล้วดูว่าคุณเห็นตรงกับคนอื่นแค่ไหน
+            พร้อมข้อเสนอแนะการทำงานต่อรัฐมนตรีรายบุคคล
+        </p>
+
+        <!-- Slider คณะรัฐมนตรี -->
+        <div class="slider-cabinet" id="slider-cabinet" style="display: none;">
+            กำลังโหลดข้อมูล...
+        </div>
+
+        <!-- สถิติภาพรวม -->
+        <div class="stat-row">
+            <div class="box">
+                <span id="people">0</span><br>
+                คนร่วมลงมติ
+            </div>
+
+            <div class="box">
+                รัฐมนตรี<br>
+                <span id="people_no_confidence">0</span><br>
+                คนที่ประชาชนไม่ไว้วางใจ
+            </div>
+
+            <div class="box">
+                <span id="mp_vote_pm">0</span><br>
+                คน สมาชิกรัฐสภาที่ไม่ไว้วางใจนายกรัฐมนตรี
+            </div>
+        </div>
+
+        <!-- เข้าร่วมแคมเปญ -->
+        <div class="join" id="join">
+            <a href="/join.html">เข้าร่วมแคมเปญ</a>
+        </div>
+
+        <div class="data">
+            <a href="https://docs.google.com/document/d/1MToZqy2sKBwh5NBt6fkhNeXyQxsqAp3pVeSDCkn2o1Q/edit?usp=sharing">
+                ดูหลักฐานชำแหละรัฐบาล
+            </a>
+        </div>
+
+        <!-- กระดานผล -->
+        <section class="result-section">
+            <h2>🏆 กระดานผลการลงมติ</h2>
+            <p>เรียงตาม % ไม่ไว้วางใจ · อัปเดตทุก 2 นาที</p>
+
+            <div id="result-board">
+                กำลังโหลดผลการลงมติ...
+            </div>
+        </section>
+
+        <p id="last-update"></p>
+    </main>
+
+    <script src="/javascript/result.js"></script>
+
+
+    <!-- <h1 class="Mitr">โดยที่การไม่นำพาและการหมิ่นในคุณค่าของสิทธิมนุษยชน</h1>
+    <h1 class="Krub">โดยที่การไม่นำพาและการหมิ่นในคุณค่าของสิทธิมนุษยชน</h1>
+    <h1 class="Anuphan">โดยที่การไม่นำพาและการหมิ่นในคุณค่าของสิทธิมนุษยชน</h1>
+    <h1 class="Thasadith">โดยที่การไม่นำพาและการหมิ่นในคุณค่าของสิทธิมนุษยชน</h1> -->
+</body>
+</html>

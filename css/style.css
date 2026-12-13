@@ -1,0 +1,587 @@
+@import url('https://fonts.googleapis.com/css2?family=Anuphan:wght@100..700&family=Krub:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Mitr:wght@200;300;400;500;600;700&family=Thasadith:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --or-col: #f16322;
+    --red-col: #cc202e;
+    --yl-col: #ffb629;
+    --bk-col: #000;
+    --wh: #fff;
+}
+
+body {
+    font-family: "Mitr", "Krub", "Anuphan", "Thasadith", sans-serif;
+}
+
+.Mitr {
+    font-family: "Mitr";
+}
+
+.Krub {
+    font-family: "Krub";
+}
+
+.Anuphan {
+    font-family: "Anuphan";
+}
+
+.Thasadith {
+    font-family: "Thasadith";
+}
+
+/* HEADER */
+
+header {
+    height: 70px;
+    background: var(--or-col);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    box-sizing: border-box;
+}
+
+header img {
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+}
+
+header .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 22px;
+    background: #fff;
+    color: var(--or-col);
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+header .button:hover {
+    color: var(--red-col);
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 576px) {
+    header {
+        padding: 0 15px;
+    }
+
+    header img {
+        height: 40px;
+    }
+
+    header .button {
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+}
+
+/* ================================
+   GLOBAL
+================================ */
+
+.data a {
+    font-size: 24px;
+}
+
+:root {
+    --primary: #a51d2d;
+    --primary-dark: #791321;
+    --danger: #dc3545;
+    --danger-light: #fff0f1;
+    --text: #252525;
+    --muted: #777;
+    --background: #f5f6f8;
+    --border: #e8e8e8;
+    --white: #ffffff;
+}
+
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 24px 60px;
+    color: var(--text);
+    font-family: "Anuphan", sans-serif;
+    box-sizing: border-box;
+}
+
+main * {
+    box-sizing: border-box;
+}
+
+main h2 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 0 0 14px;
+}
+
+main > p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+
+/* ================================
+   CABINET SLIDER
+================================ */
+
+.slider-cabinet {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.cabinet-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: 0.25s ease;
+}
+
+.cabinet-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.cabinet-image {
+    width: 100%;
+    height: 220px;
+    background: #eeeeee;
+    overflow: hidden;
+}
+
+.cabinet-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.cabinet-info {
+    padding: 16px;
+}
+
+.cabinet-info h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 8px;
+}
+
+.cabinet-info p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+    min-height: 65px;
+    margin: 0 0 15px;
+}
+
+.cabinet-vote {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+}
+
+.cabinet-vote strong {
+    color: var(--danger);
+    font-size: 17px;
+}
+
+
+/* ================================
+   STATISTICS
+================================ */
+
+.stat-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 35px 0;
+}
+
+.stat-row .box {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 25px 15px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--muted);
+    box-shadow: 0 3px 12px rgba(0,0,0,0.025);
+}
+
+.stat-row .box span {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+
+/* ================================
+   JOIN CAMPAIGN
+================================ */
+
+.join {
+    margin: 30px 0 15px;
+}
+
+.join a {
+    display: block;
+    width: 100%;
+    padding: 16px 20px;
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 17px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.join a:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+main > div > a {
+    color: var(--primary);
+    font-size: 14px;
+    text-decoration: none;
+}
+
+main > div > a:hover {
+    text-decoration: underline;
+}
+
+
+/* ================================
+   RESULT SECTION
+================================ */
+
+.result-section {
+    margin-top: 50px;
+}
+
+.result-section h2 {
+    font-size: 25px;
+    border-left: 5px solid var(--primary);
+    padding-left: 14px;
+    margin-bottom: 5px;
+}
+
+.result-section > p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+
+/* ================================
+   RESULT CARD
+================================ */
+
+#result-board {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.result-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 17px 20px;
+    transition: 0.2s;
+}
+
+.result-card:hover {
+    border-color: #d9a0a6;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.result-rank {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f1f1;
+    border-radius: 50%;
+    font-weight: 800;
+    font-size: 15px;
+}
+
+.result-card:nth-child(1) .result-rank {
+    background: #a51d2d;
+    color: white;
+}
+
+.result-image {
+    width: 75px;
+    height: 85px;
+    min-width: 75px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #eee;
+}
+
+.result-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.result-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.result-content h3 {
+    font-size: 16px;
+    margin: 0 0 8px;
+    font-weight: 700;
+}
+
+.result-votes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+
+/* ================================
+   RATING BAR / RBAR
+================================ */
+
+.rbar {
+    width: 100%;
+    height: 10px;
+    background: #eeeeee;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 12px 0 5px;
+}
+
+.rbar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #f08080, #b51f32);
+    border-radius: 20px;
+    transition: width 0.8s ease;
+}
+
+.rbar-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--danger);
+    text-align: right;
+}
+
+
+/* ================================
+   RESULT PERCENTAGE
+================================ */
+
+.result-percentage {
+    min-width: 85px;
+    text-align: right;
+}
+
+.result-percentage strong {
+    display: block;
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--danger);
+}
+
+.result-percentage small {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+
+/* ================================
+   PROGRESS BAR
+================================ */
+
+.vote-progress {
+    width: 100%;
+    height: 7px;
+    background: #eeeeee;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 8px 0;
+}
+
+.vote-progress-bar {
+    height: 100%;
+    background: var(--danger);
+    border-radius: 20px;
+    transition: width 0.6s ease;
+}
+
+
+/* ================================
+   LAST UPDATE
+================================ */
+
+#last-update {
+    text-align: right;
+    font-size: 12px;
+    color: #999;
+    margin-top: 20px;
+}
+
+
+/* ================================
+   RESPONSIVE - TABLET
+================================ */
+
+@media (max-width: 900px) {
+
+    .slider-cabinet {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main {
+        padding: 25px 18px 45px;
+    }
+
+}
+
+
+/* ================================
+   RESPONSIVE - MOBILE
+================================ */
+
+@media (max-width: 600px) {
+
+    main {
+        padding: 22px 14px 40px;
+    }
+
+    main h2 {
+        font-size: 23px;
+    }
+
+    main > p {
+        font-size: 13px;
+    }
+
+    .slider-cabinet {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .cabinet-image {
+        height: 155px;
+    }
+
+    .cabinet-info {
+        padding: 11px;
+    }
+
+    .cabinet-info h3 {
+        font-size: 14px;
+    }
+
+    .cabinet-info p {
+        font-size: 11px;
+        min-height: 85px;
+    }
+
+    .stat-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin: 25px 0;
+    }
+
+    .stat-row .box {
+        padding: 16px;
+    }
+
+    .stat-row .box span {
+        font-size: 28px;
+    }
+
+    .result-section h2 {
+        font-size: 21px;
+    }
+
+    .result-card {
+        gap: 10px;
+        padding: 12px 10px;
+        flex-wrap: wrap;
+    }
+
+    .result-rank {
+        width: 27px;
+        height: 27px;
+        min-width: 27px;
+        font-size: 12px;
+    }
+
+    .result-image {
+        width: 55px;
+        height: 65px;
+        min-width: 55px;
+    }
+
+    .result-content {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .result-content h3 {
+        font-size: 13px;
+    }
+
+    .result-votes {
+        font-size: 10px;
+        gap: 5px 9px;
+    }
+
+    .result-percentage {
+        min-width: 55px;
+    }
+
+    .result-percentage strong {
+        font-size: 20px;
+    }
+
+    .result-percentage small {
+        font-size: 9px;
+    }
+
+    .rbar {
+        height: 8px;
+    }
+
+}
